@@ -1,0 +1,6 @@
+id=redmi12_ir_fix
+name=Redmi 12 (fire) Native IR HAL
+version=1.0
+versionCode=5
+author=Flasix67
+description=Custom AIDL ConsumerIr HAL for MTK /dev/irtx
