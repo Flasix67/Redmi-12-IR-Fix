@@ -1,0 +1,1 @@
+# Redmi-12-IR-Fix
